@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SugarBloom Cakes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <header class="hero" id="home">
+        <nav class="nav">
+            <div class="logo">SugarBloom</div>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#collections">Collections</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="hero-content">
+            <p class="eyebrow">Artisanal Cake Studio</p>
+            <h1>Celebrate life with cakes that taste as dreamy as they look.</h1>
+            <p class="subtitle">
+                Hand-crafted cakes made fresh daily with locally sourced ingredients and a dash of love.
+            </p>
+            <div class="hero-cta">
+                <a class="btn primary" href="#collections">Browse Cakes</a>
+                <a class="btn secondary" href="#contact">Custom Order</a>
+            </div>
+        </div>
+        <div class="hero-floating">
+            <div class="floating-card" data-animate>
+                <span>✨</span>
+                <p>Voted "Best Wedding Cakes" Phnom Penh 2024</p>
+            </div>
+            <div class="floating-card" data-animate>
+                <span>🌿</span>
+                <p>Organic vanilla beans & single-origin cacao</p>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="collections" id="collections">
+            <div class="section-heading">
+                <p class="eyebrow">Featured Flavors</p>
+                <h2>Curated collections for every celebration.</h2>
+                <p>Choose from best-selling designs or craft the centerpiece of your dreams.</p>
+            </div>
+            <div class="filter-bar" role="tablist" aria-label="Filter cakes by flavor profile">
+                <button class="filter-pill active" data-filter="all" role="tab">All</button>
+                <button class="filter-pill" data-filter="classic" role="tab">Classic</button>
+                <button class="filter-pill" data-filter="strawberry" role="tab">Strawberry</button>
+                <button class="filter-pill" data-filter="chocolate" role="tab">Chocolate</button>
+                <button class="filter-pill" data-filter="rainbow" role="tab">Rainbow</button>
+                <button class="filter-pill" data-filter="caramel" role="tab">Caramel</button>
+                <button class="filter-pill" data-filter="velvet" role="tab">Velvet</button>
+            </div>
+            <div class="card-grid">
+                <article class="product-card" data-category="classic">
+                    <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Confetti Jubilee</h3>
+                        <p>Classic vanilla layers, funfetti crumb, and silky Swiss meringue with rainbow sprinkles.</p>
+                        <div class="product-meta">
+                            <span class="price">$64</span>
+                            <button class="btn ghost" data-product="Confetti Jubilee">Quick view</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="product-card" data-category="strawberry">
+                    <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1478145046317-39f10e56b5e9?auto=format&fit=crop&w=900&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Strawberry Fraisier</h3>
+                        <p>Fraîche mousseline cream, vanilla génoise, and a crown of glazed berries.</p>
+                        <div class="product-meta">
+                            <span class="price">$78</span>
+                            <button class="btn ghost" data-product="Strawberry Fraisier">Quick view</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="product-card" data-category="chocolate">
+                    <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1470337458703-46ad1756a187?auto=format&fit=crop&w=900&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Mocha Truffle Slice</h3>
+                        <p>Dark chocolate sponge with espresso ganache, cocoa nib crunch, and piped rosettes.</p>
+                        <div class="product-meta">
+                            <span class="price">$72</span>
+                            <button class="btn ghost" data-product="Mocha Truffle Slice">Quick view</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="product-card" data-category="rainbow">
+                    <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Skyline Rainbow</h3>
+                        <p>Six pastel sponges layered with vanilla bean buttercream and confetti shards.</p>
+                        <div class="product-meta">
+                            <span class="price">$88</span>
+                            <button class="btn ghost" data-product="Skyline Rainbow">Quick view</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="product-card" data-category="caramel">
+                    <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=900&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Café Caramel Torte</h3>
+                        <p>Brown butter sponge soaked in espresso syrup with salted caramel buttercream swirls.</p>
+                        <div class="product-meta">
+                            <span class="price">$84</span>
+                            <button class="btn ghost" data-product="Café Caramel Torte">Quick view</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="product-card" data-category="velvet">
+                    <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1481391032119-d89fee407e44?auto=format&fit=crop&w=900&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Petal Pink Velvet</h3>
+                        <p>Blush velvet cake, rosewater cream cheese, and cascading strawberry shards.</p>
+                        <div class="product-meta">
+                            <span class="price">$76</span>
+                            <button class="btn ghost" data-product="Petal Pink Velvet">Quick view</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <div class="about-media">
+                <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=80" alt="Baker decorating a cake" />
+            </div>
+            <div class="about-content">
+                <p class="eyebrow">Our story</p>
+                <h2>Baking memories since 2012.</h2>
+                <p>
+                    SugarBloom started as a tiny kitchen dream and has blossomed into a boutique cake studio serving weddings,
+                    birthdays, and everything worth celebrating. Every design is sketched by hand and crafted with premium ingredients.
+                </p>
+                <ul class="about-list">
+                    <li>Locally sourced dairy & free-range eggs</li>
+                    <li>Customizable flavors, fillings, and finishes</li>
+                    <li>Complimentary tasting boxes for events</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="experience" id="experience">
+            <div class="experience-content" data-animate>
+                <p class="eyebrow">The SugarBloom Way</p>
+                <h2>An immersive cake experience from sketch to slice.</h2>
+                <p>
+                    Every commission moves through our four-step atelier process so you receive a flawless centrepiece and a stress-free planning journey.
+                </p>
+                <ul class="experience-timeline">
+                    <li>
+                        <h3>01 · Flavor Lab</h3>
+                        <p>Guided tasting flight curated to your palate, dietary needs, and inspiration board.</p>
+                    </li>
+                    <li>
+                        <h3>02 · Design Storyboard</h3>
+                        <p>Illustrated sketches with palette swatches, sugar-flower concepts, and stand styling.</p>
+                    </li>
+                    <li>
+                        <h3>03 · Sugar Studio</h3>
+                        <p>Hand-piped textures, sculpted botanicals, and slow-whipped fillings crafted in small batches.</p>
+                    </li>
+                    <li>
+                        <h3>04 · White-Glove Delivery</h3>
+                        <p>Climate-controlled transport, on-site assembly, and final styling with fresh blooms.</p>
+                    </li>
+                </ul>
+            </div>
+            <div class="experience-stats" data-animate>
+                <div>
+                    <strong>320+</strong>
+                    <span>Celebrations served</span>
+                </div>
+                <div>
+                    <strong>12</strong>
+                    <span>Signature flavor bases</span>
+                </div>
+                <div>
+                    <strong>48h</strong>
+                    <span>Custom quote turnaround</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="testimonials" id="testimonials">
+            <div class="section-heading">
+                <p class="eyebrow">Kind words</p>
+                <h2>Customers can taste the love.</h2>
+            </div>
+            <div class="testimonial-carousel">
+                <article class="testimonial active">
+                    <p>“Our wedding cake was an absolute showstopper. Guests still ask who baked it!”</p>
+                    <span>- Mira & Joel</span>
+                </article>
+                <article class="testimonial">
+                    <p>“The textures, the flavors, the artistry—every detail felt bespoke.”</p>
+                    <span>- Lana P.</span>
+                </article>
+                <article class="testimonial">
+                    <p>“Finally a bakery that cares about dietary needs without compromising on taste.”</p>
+                    <span>- Dev & Rhea</span>
+                </article>
+            </div>
+        </section>
+
+        <section class="gallery" aria-label="Signature showcase">
+            <div class="section-heading">
+                <p class="eyebrow">Gallery</p>
+                <h2>Seasonal signatures & bespoke centerpiece moments.</h2>
+            </div>
+            <div class="gallery-grid">
+                <figure data-animate>
+                    <img src="https://images.unsplash.com/photo-1495147466023-ac5c588e2e94?auto=format&fit=crop&w=800&q=80" alt="Ivory sugar flowers" />
+                    <figcaption>Lily sugar lace · Pistachio cardamom</figcaption>
+                </figure>
+                <figure data-animate>
+                    <img src="https://images.unsplash.com/photo-1464349153735-7db50ed83c84?auto=format&fit=crop&w=800&q=80" alt="Chocolate drip cake" />
+                    <figcaption>Midnight cacao drip · Burnt honey caramel</figcaption>
+                </figure>
+                <figure data-animate>
+                    <img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?auto=format&fit=crop&w=800&q=80" alt="Fruit cake" />
+                    <figcaption>Champagne citrus torch · Candied kumquat</figcaption>
+                </figure>
+                <figure data-animate>
+                    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=80" alt="Cupcake tower" />
+                    <figcaption>Mini tasting tower · Earl grey crème</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="contact" id="contact">
+            <div class="section-heading">
+                <p class="eyebrow">Say hello</p>
+                <h2>Ready to plan your cake?</h2>
+                <p>Tell us about your event and we will craft a custom proposal within 24 hours.</p>
+            </div>
+            <form class="contact-form" id="cakeForm">
+                <div class="form-row">
+                    <label>
+                        Name
+                        <input type="text" name="name" placeholder="Your full name" required />
+                    </label>
+                    <label>
+                        Email
+                        <input type="email" name="email" placeholder="you@email.com" required />
+                    </label>
+                </div>
+                <div class="form-row">
+                    <label>
+                        Event date
+                        <input type="date" name="date" required />
+                    </label>
+                    <label>
+                        Guest count
+                        <input type="number" name="guests" min="10" max="300" placeholder="e.g. 120" required />
+                    </label>
+                </div>
+                <label>
+                    Message
+                    <textarea name="message" rows="4" placeholder="Share your vision, theme, or favorite flavors" required></textarea>
+                </label>
+                <button class="btn primary" type="submit">Submit request</button>
+                <p class="form-feedback" role="status" aria-live="polite"></p>
+            </form>
+            <div class="studio-info" data-animate>
+                <div>
+                    <h3>Visit the studio</h3>
+                    <p>#22 Street 360, BKK1<br />Phnom Penh, Cambodia</p>
+                    <p>Open Tue–Sun · 9a–7p</p>
+                </div>
+                <div>
+                    <h3>Concierge</h3>
+                    <p>+855 78 555 210</p>
+                    <p><a href="mailto:hello@sugarbloom.studio">hello@sugarbloom.studio</a></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© <span id="year"></span> SugarBloom Cakes · Phnom Penh</p>
+        <div class="socials">
+            <a href="#" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4z" stroke="currentColor" stroke-width="1.5" />
+                    <circle cx="12" cy="12" r="3.2" stroke="currentColor" stroke-width="1.5" />
+                    <circle cx="17.2" cy="6.8" r="0.9" fill="currentColor" />
+                </svg>
+            </a>
+            <a href="#" aria-label="Facebook">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M14 9h3V6h-3c-1.7 0-3 1.3-3 3v3H8v3h3v6h3v-6h3l1-3h-4V9c0-.6.4-1 1-1z" stroke="currentColor" stroke-width="1.5" />
+                </svg>
+            </a>
+        </div>
+    </footer>
+
+    <div class="modal" id="productModal" aria-hidden="true" role="dialog" aria-modal="false">
+        <div class="modal-dialog" role="document">
+            <button class="modal-close" aria-label="Close modal">×</button>
+            <div class="modal-body">
+                <h3 id="modalTitle">Cake detail</h3>
+                <p id="modalDescription"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
